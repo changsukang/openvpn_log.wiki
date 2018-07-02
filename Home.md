@@ -1,1 +1,1 @@
-This will crawl status from OpenVPN community version, parse and store the information in a PostgreSQL server. Because the community version provides only volatile status, not detailed logs such as how long a user connected from when to when, I started developing to get the information.
+This crawls status from OpenVPN community version, parse and store the information in a PostgreSQL server. Because the community version provides only volatile status, not detailed logs such as how long a user connected from when to when, I have developed to get the information.
