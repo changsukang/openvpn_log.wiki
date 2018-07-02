@@ -1,1 +1,0 @@
-This Python3 scripts will crawl status from OpenVPN community version, parse and store the information in a PostgreSQL server. It's because OpenVPN Community version provides only volatile status, not full logs such as how long a user connected from when to when. 
